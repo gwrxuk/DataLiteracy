@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 1: Data Fundamentals | DLP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/module.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-brand">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">DLP</span>
+            </a>
+        </div>
+        <div class="module-nav-info">
+            <span class="module-label">Module 1</span>
+            <span class="module-title-nav">Data Fundamentals</span>
+        </div>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+                <span class="theme-icon">◐</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="module-container">
+        <!-- Sidebar -->
+        <aside class="module-sidebar">
+            <div class="module-progress-panel">
+                <div class="progress-circle">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="progress-bg" cx="50" cy="50" r="45"/>
+                        <circle class="progress-fill" cx="50" cy="50" r="45" 
+                                stroke-dasharray="283" stroke-dashoffset="0"/>
+                    </svg>
+                    <span class="progress-text">100%</span>
+                </div>
+                <p class="progress-label">Module Complete</p>
+            </div>
+
+            <nav class="lesson-nav">
+                <h4>Lessons</h4>
+                <ul class="lesson-list">
+                    <li class="lesson-item completed active" data-lesson="1">
+                        <span class="lesson-status">✓</span>
+                        <span class="lesson-title">What is Data?</span>
+                    </li>
+                    <li class="lesson-item completed" data-lesson="2">
+                        <span class="lesson-status">✓</span>
+                        <span class="lesson-title">Data Types & Structures</span>
+                    </li>
+                    <li class="lesson-item completed" data-lesson="3">
+                        <span class="lesson-status">✓</span>
+                        <span class="lesson-title">Data Quality</span>
+                    </li>
+                    <li class="lesson-item completed" data-lesson="4">
+                        <span class="lesson-status">✓</span>
+                        <span class="lesson-title">The Data Lifecycle</span>
+                    </li>
+                    <li class="lesson-item completed" data-lesson="5">
+                        <span class="lesson-status">✓</span>
+                        <span class="lesson-title">Data Ethics & Privacy</span>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="module-actions">
+                <a href="02-statistics.html" class="btn btn-primary btn-full">
+                    Next Module →
+                </a>
+            </div>
+        </aside>
+
+        <!-- Content -->
+        <div class="module-content">
+            <header class="module-header">
+                <div class="module-breadcrumb">
+                    <a href="../index.html#curriculum">Curriculum</a>
+                    <span>/</span>
+                    <span>Foundation Track</span>
+                    <span>/</span>
+                    <span>Module 1</span>
+                </div>
+                <h1>Data Fundamentals</h1>
+                <p class="module-description">
+                    Understand the building blocks of data: types, structures, quality, and the complete 
+                    data lifecycle. This foundational module prepares you for advanced analytics work.
+                </p>
+                <div class="module-stats">
+                    <span class="stat">⏱ 4 hours</span>
+                    <span class="stat">📖 5 lessons</span>
+                    <span class="stat">🎯 8 exercises</span>
+                    <span class="stat">📝 1 quiz</span>
+                </div>
+            </header>
+
+            <!-- Lesson 1 -->
+            <section class="lesson" id="lesson-1">
+                <h2>1. What is Data?</h2>
+                
+                <div class="lesson-content">
+                    <p>
+                        Data is the foundation of all analytical work. At its core, <strong>data</strong> represents 
+                        facts, observations, or measurements that have been collected and can be processed to 
+                        extract meaningful information.
+                    </p>
+
+                    <div class="info-box">
+                        <h4>📚 Key Definition</h4>
+                        <p>
+                            <strong>Data</strong> (noun): Individual facts, statistics, or items of information, 
+                            often numeric, collected together for reference or analysis.
+                        </p>
+                    </div>
+
+                    <h3>Data vs. Information vs. Knowledge</h3>
+                    <p>Understanding the hierarchy of data transformation is crucial:</p>
+
+                    <div class="concept-diagram">
+                        <div class="diagram-step">
+                            <div class="step-icon">📊</div>
+                            <h4>Data</h4>
+                            <p>Raw facts and figures</p>
+                            <code>42, "Singapore", 2024-01-15</code>
+                        </div>
+                        <div class="diagram-arrow">→</div>
+                        <div class="diagram-step">
+                            <div class="step-icon">💡</div>
+                            <h4>Information</h4>
+                            <p>Data with context and meaning</p>
+                            <code>"42 employees in Singapore office"</code>
+                        </div>
+                        <div class="diagram-arrow">→</div>
+                        <div class="diagram-step">
+                            <div class="step-icon">🧠</div>
+                            <h4>Knowledge</h4>
+                            <p>Information + experience + insight</p>
+                            <code>"Need to expand Singapore team to meet Q2 targets"</code>
+                        </div>
+                    </div>
+
+                    <h3>Sources of Data</h3>
+                    <p>In modern organizations, data comes from diverse sources:</p>
+
+                    <div class="grid-2col">
+                        <div class="card-mini">
+                            <h4>🏢 Internal Sources</h4>
+                            <ul>
+                                <li>Transaction systems (ERP, CRM)</li>
+                                <li>Employee databases</li>
+                                <li>Internal surveys</li>
+                                <li>Operational logs</li>
+                                <li>Financial records</li>
+                            </ul>
+                        </div>
+                        <div class="card-mini">
+                            <h4>🌐 External Sources</h4>
+                            <ul>
+                                <li>Public datasets</li>
+                                <li>Social media feeds</li>
+                                <li>Market research</li>
+                                <li>Government statistics</li>
+                                <li>Third-party APIs</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="exercise-inline">
+                        <h4>🎯 Quick Exercise</h4>
+                        <p>Think about your own workplace. List three internal and three external data sources that your organization uses or could use.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lesson 2 -->
+            <section class="lesson" id="lesson-2">
+                <h2>2. Data Types & Structures</h2>
+                
+                <div class="lesson-content">
+                    <p>
+                        Understanding data types is essential for proper data handling, storage, and analysis.
+                        Different types require different analytical approaches.
+                    </p>
+
+                    <h3>Categorical vs. Numerical Data</h3>
+                    
+                    <div class="comparison-table">
+                        <div class="table-header">
+                            <div class="col">Categorical (Qualitative)</div>
+                            <div class="col">Numerical (Quantitative)</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="col">
+                                <strong>Nominal</strong>: No natural order
+                                <br><em>e.g., colors, countries, departments</em>
+                            </div>
+                            <div class="col">
+                                <strong>Discrete</strong>: Countable, whole numbers
+                                <br><em>e.g., number of employees, product count</em>
+                            </div>
+                        </div>
+                        <div class="table-row">
+                            <div class="col">
+                                <strong>Ordinal</strong>: Has natural order
+                                <br><em>e.g., satisfaction ratings, education level</em>
+                            </div>
+                            <div class="col">
+                                <strong>Continuous</strong>: Any value in a range
+                                <br><em>e.g., temperature, revenue, time</em>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3>Structured vs. Unstructured Data</h3>
+
+                    <div class="grid-2col">
+                        <div class="card-mini highlight-green">
+                            <h4>Structured Data</h4>
+                            <p>Organized in rows and columns with defined schema</p>
+                            <ul>
+                                <li>Relational databases</li>
+                                <li>Spreadsheets</li>
+                                <li>CSV files</li>
+                            </ul>
+                            <div class="code-example">
+<pre>| ID  | Name    | Sales |
+|-----|---------|-------|
+| 001 | Product | 1500  |
+| 002 | Service | 3200  |</pre>
+                            </div>
+                        </div>
+                        <div class="card-mini highlight-blue">
+                            <h4>Unstructured Data</h4>
+                            <p>No predefined format or organization</p>
+                            <ul>
+                                <li>Text documents</li>
+                                <li>Images and videos</li>
+                                <li>Social media posts</li>
+                            </ul>
+                            <div class="code-example">
+<pre>"Great product! Really helped 
+our team improve efficiency. 
+Would recommend to others."</pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="warning-box">
+                        <h4>⚠️ Common Pitfall</h4>
+                        <p>
+                            Numbers aren't always numerical data! ZIP codes, phone numbers, and ID numbers 
+                            are categorical—you can't meaningfully average them.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lesson 3 -->
+            <section class="lesson" id="lesson-3">
+                <h2>3. Data Quality</h2>
+                
+                <div class="lesson-content">
+                    <p>
+                        "Garbage in, garbage out" — the quality of your analysis is only as good as the 
+                        quality of your data. Understanding and ensuring data quality is a critical skill.
+                    </p>
+
+                    <h3>The Six Dimensions of Data Quality</h3>
+
+                    <div class="quality-grid">
+                        <div class="quality-card">
+                            <div class="quality-icon">✓</div>
+                            <h4>Accuracy</h4>
+                            <p>Does the data correctly represent reality?</p>
+                        </div>
+                        <div class="quality-card">
+                            <div class="quality-icon">🔗</div>
+                            <h4>Completeness</h4>
+                            <p>Is all required data present?</p>
+                        </div>
+                        <div class="quality-card">
+                            <div class="quality-icon">🔄</div>
+                            <h4>Consistency</h4>
+                            <p>Is data uniform across systems?</p>
+                        </div>
+                        <div class="quality-card">
+                            <div class="quality-icon">⏰</div>
+                            <h4>Timeliness</h4>
+                            <p>Is data current and up-to-date?</p>
+                        </div>
+                        <div class="quality-card">
+                            <div class="quality-icon">✅</div>
+                            <h4>Validity</h4>
+                            <p>Does data conform to rules and formats?</p>
+                        </div>
+                        <div class="quality-card">
+                            <div class="quality-icon">🔍</div>
+                            <h4>Uniqueness</h4>
+                            <p>Are records properly deduplicated?</p>
+                        </div>
+                    </div>
+
+                    <h3>Common Data Quality Issues</h3>
+                    <ul class="styled-list">
+                        <li><strong>Missing values</strong> — Empty cells or NULL entries</li>
+                        <li><strong>Duplicate records</strong> — Same data entered multiple times</li>
+                        <li><strong>Inconsistent formats</strong> — Dates as "01/15/24" vs "2024-01-15"</li>
+                        <li><strong>Outliers</strong> — Values far outside expected range</li>
+                        <li><strong>Data entry errors</strong> — Typos and transcription mistakes</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Navigation -->
+            <div class="lesson-navigation">
+                <a href="../index.html#curriculum" class="btn btn-secondary">
+                    ← Back to Curriculum
+                </a>
+                <a href="02-statistics.html" class="btn btn-primary">
+                    Next: Statistical Thinking →
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Theme toggle
+        const toggle = document.getElementById('themeToggle');
+        const html = document.documentElement;
+        
+        const savedTheme = localStorage.getItem('dlp-theme') || 'dark';
+        html.dataset.theme = savedTheme;
+        
+        toggle.addEventListener('click', () => {
+            const newTheme = html.dataset.theme === 'dark' ? 'light' : 'dark';
+            html.dataset.theme = newTheme;
+            localStorage.setItem('dlp-theme', newTheme);
+        });
+
+        // Lesson navigation
+        const lessonItems = document.querySelectorAll('.lesson-item');
+        lessonItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const lessonId = item.dataset.lesson;
+                const lesson = document.getElementById(`lesson-${lessonId}`);
+                if (lesson) {
+                    lesson.scrollIntoView({ behavior: 'smooth' });
+                    lessonItems.forEach(i => i.classList.remove('active'));
+                    item.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+

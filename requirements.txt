@@ -1,0 +1,40 @@
+# Data Literacy Programme - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Data Science
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+
+# Jupyter Environment
+jupyter>=1.0.0
+jupyterlab>=4.0.0
+notebook>=7.0.0
+
+# Data Processing
+openpyxl>=3.1.0  # Excel support
+xlrd>=2.0.0      # Excel reading
+
+# Statistics
+statsmodels>=0.14.0
+
+# Optional: Deep Learning (uncomment if needed)
+# tensorflow>=2.12.0
+# torch>=2.0.0
+
+# Optional: NLP (uncomment if needed)
+# nltk>=3.8.0
+# spacy>=3.5.0
+
+# Utilities
+tqdm>=4.65.0     # Progress bars
+python-dotenv>=1.0.0  # Environment variables
+

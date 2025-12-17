@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Literacy Programme | DLP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-brand">
+            <div class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">DLP</span>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="#dashboard" class="nav-link active" data-section="dashboard">Dashboard</a>
+            <a href="#curriculum" class="nav-link" data-section="curriculum">Curriculum</a>
+            <a href="#interactive" class="nav-link" data-section="interactive">Interactive Lab</a>
+            <a href="#assessments" class="nav-link" data-section="assessments">Assessments</a>
+            <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+            <a href="#resources" class="nav-link" data-section="resources">Resources</a>
+        </div>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+                <span class="theme-icon">◐</span>
+            </button>
+            <div class="user-avatar">JL</div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <p class="hero-label">DATA LITERACY PROGRAMME</p>
+                    <h1 class="hero-title">
+                        Master the Art of <br>
+                        <span class="highlight">Data-Driven</span> Decision Making
+                    </h1>
+                    <p class="hero-description">
+                        Equipping professionals with critical AI, Machine Learning, and Data Analytics skills 
+                        to thrive in an increasingly data-driven world.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary" onclick="navigateTo('curriculum')">
+                            <span>Start Learning</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                        <button class="btn btn-secondary" onclick="navigateTo('interactive')">
+                            Try Interactive Lab
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="data-orb">
+                        <div class="orb-ring ring-1"></div>
+                        <div class="orb-ring ring-2"></div>
+                        <div class="orb-ring ring-3"></div>
+                        <div class="orb-core"></div>
+                        <div class="orb-particles">
+                            <span class="particle p1">◇</span>
+                            <span class="particle p2">△</span>
+                            <span class="particle p3">○</span>
+                            <span class="particle p4">□</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-content">
+                        <span class="stat-number">12</span>
+                        <span class="stat-label">Core Modules</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-content">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Hands-on Exercises</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-content">
+                        <span class="stat-number">8</span>
+                        <span class="stat-label">Capstone Projects</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-content">
+                        <span class="stat-number">40h</span>
+                        <span class="stat-label">Video Content</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Section -->
+            <div class="dashboard-grid">
+                <div class="card progress-card">
+                    <div class="card-header">
+                        <h3>Your Progress</h3>
+                        <span class="badge badge-success">On Track</span>
+                    </div>
+                    <div class="progress-chart">
+                        <canvas id="progressChart"></canvas>
+                    </div>
+                    <div class="progress-stats">
+                        <div class="progress-stat">
+                            <span class="progress-stat-value">67%</span>
+                            <span class="progress-stat-label">Overall Completion</span>
+                        </div>
+                        <div class="progress-stat">
+                            <span class="progress-stat-value">4/12</span>
+                            <span class="progress-stat-label">Modules Completed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card upcoming-card">
+                    <div class="card-header">
+                        <h3>Continue Learning</h3>
+                    </div>
+                    <div class="upcoming-list">
+                        <div class="upcoming-item current">
+                            <div class="upcoming-icon">🤖</div>
+                            <div class="upcoming-content">
+                                <span class="upcoming-title">Introduction to Machine Learning</span>
+                                <span class="upcoming-meta">Module 8 • 45% complete</span>
+                            </div>
+                            <button class="btn btn-sm">Continue</button>
+                        </div>
+                        <div class="upcoming-item">
+                            <div class="upcoming-icon">📈</div>
+                            <div class="upcoming-content">
+                                <span class="upcoming-title">Predictive Analytics</span>
+                                <span class="upcoming-meta">Module 9 • Not started</span>
+                            </div>
+                            <button class="btn btn-sm btn-ghost">Preview</button>
+                        </div>
+                        <div class="upcoming-item">
+                            <div class="upcoming-icon">🧠</div>
+                            <div class="upcoming-content">
+                                <span class="upcoming-title">Neural Networks Fundamentals</span>
+                                <span class="upcoming-meta">Module 10 • Not started</span>
+                            </div>
+                            <button class="btn btn-sm btn-ghost">Preview</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card achievements-card">
+                    <div class="card-header">
+                        <h3>Recent Achievements</h3>
+                    </div>
+                    <div class="achievements-list">
+                        <div class="achievement">
+                            <span class="achievement-icon">🏅</span>
+                            <div class="achievement-content">
+                                <span class="achievement-title">Data Wrangler</span>
+                                <span class="achievement-desc">Completed all data cleaning exercises</span>
+                            </div>
+                        </div>
+                        <div class="achievement">
+                            <span class="achievement-icon">⭐</span>
+                            <div class="achievement-content">
+                                <span class="achievement-title">Statistical Thinker</span>
+                                <span class="achievement-desc">Scored 95% on statistics assessment</span>
+                            </div>
+                        </div>
+                        <div class="achievement">
+                            <span class="achievement-icon">🎨</span>
+                            <div class="achievement-content">
+                                <span class="achievement-title">Visualization Pro</span>
+                                <span class="achievement-desc">Created 10 compelling charts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum Section -->
+        <section id="curriculum" class="section">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Curriculum</h2>
+                    <p class="section-subtitle">A comprehensive journey from data fundamentals to AI mastery</p>
+                </div>
+                <div class="section-actions">
+                    <div class="filter-tabs">
+                        <button class="filter-tab active" data-filter="all">All Tracks</button>
+                        <button class="filter-tab" data-filter="foundation">Foundation</button>
+                        <button class="filter-tab" data-filter="analytics">Analytics</button>
+                        <button class="filter-tab" data-filter="ai-ml">AI & ML</button>
+                        <button class="filter-tab" data-filter="applied">Applied</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="curriculum-tracks">
+                <!-- Foundation Track -->
+                <div class="track" data-track="foundation">
+                    <div class="track-header">
+                        <span class="track-icon">🏛️</span>
+                        <h3 class="track-title">Foundation Track</h3>
+                        <span class="track-modules">3 Modules</span>
+                    </div>
+                    <div class="modules-grid">
+                        <div class="module-card completed" data-module="1">
+                            <div class="module-status">✓</div>
+                            <div class="module-number">01</div>
+                            <h4 class="module-title">Data Fundamentals</h4>
+                            <p class="module-desc">Understanding data types, structures, quality, and the data lifecycle</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 4 hours</span>
+                                <span class="module-exercises">🎯 8 exercises</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="module-card completed" data-module="2">
+                            <div class="module-status">✓</div>
+                            <div class="module-number">02</div>
+                            <h4 class="module-title">Statistical Thinking</h4>
+                            <p class="module-desc">Descriptive statistics, probability distributions, and hypothesis testing</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 6 hours</span>
+                                <span class="module-exercises">🎯 12 exercises</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="module-card completed" data-module="3">
+                            <div class="module-status">✓</div>
+                            <div class="module-number">03</div>
+                            <h4 class="module-title">Data Visualization</h4>
+                            <p class="module-desc">Charts, dashboards, and the art of storytelling with data</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 5 hours</span>
+                                <span class="module-exercises">🎯 10 exercises</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analytics Track -->
+                <div class="track" data-track="analytics">
+                    <div class="track-header">
+                        <span class="track-icon">📊</span>
+                        <h3 class="track-title">Analytics Track</h3>
+                        <span class="track-modules">3 Modules</span>
+                    </div>
+                    <div class="modules-grid">
+                        <div class="module-card completed" data-module="4">
+                            <div class="module-status">✓</div>
+                            <div class="module-number">04</div>
+                            <h4 class="module-title">Data Wrangling</h4>
+                            <p class="module-desc">Cleaning, transforming, and preparing data for analysis</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 5 hours</span>
+                                <span class="module-exercises">🎯 15 exercises</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="module-card in-progress" data-module="5">
+                            <div class="module-status">◐</div>
+                            <div class="module-number">05</div>
+                            <h4 class="module-title">Exploratory Data Analysis</h4>
+                            <p class="module-desc">Pattern discovery, correlation analysis, and insight generation</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 4 hours</span>
+                                <span class="module-exercises">🎯 8 exercises</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="module-card" data-module="6">
+                            <div class="module-status">○</div>
+                            <div class="module-number">06</div>
+                            <h4 class="module-title">Business Intelligence</h4>
+                            <p class="module-desc">Reporting, KPIs, dashboards, and decision support systems</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 4 hours</span>
+                                <span class="module-exercises">🎯 6 exercises</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI & ML Track -->
+                <div class="track" data-track="ai-ml">
+                    <div class="track-header">
+                        <span class="track-icon">🤖</span>
+                        <h3 class="track-title">AI & Machine Learning Track</h3>
+                        <span class="track-modules">4 Modules</span>
+                    </div>
+                    <div class="modules-grid">
+                        <div class="module-card" data-module="7">
+                            <div class="module-status">○</div>
+                            <div class="module-number">07</div>
+                            <h4 class="module-title">Introduction to AI</h4>
+                            <p class="module-desc">Core concepts, history, capabilities, and real-world applications</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 3 hours</span>
+                                <span class="module-exercises">🎯 5 exercises</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="module-card" data-module="8">
+                            <div class="module-status">○</div>
+                            <div class="module-number">08</div>
+                            <h4 class="module-title">Machine Learning Basics</h4>
+                            <p class="module-desc">Supervised, unsupervised learning, and model evaluation</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 6 hours</span>
+                                <span class="module-exercises">🎯 12 exercises</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="module-card" data-module="9">
+                            <div class="module-status">○</div>
+                            <div class="module-number">09</div>
+                            <h4 class="module-title">Deep Learning & Neural Networks</h4>
+                            <p class="module-desc">Modern AI architectures, CNNs, RNNs, and transformers</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 5 hours</span>
+                                <span class="module-exercises">🎯 8 exercises</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="module-card" data-module="10">
+                            <div class="module-status">○</div>
+                            <div class="module-number">10</div>
+                            <h4 class="module-title">AI Ethics & Responsible AI</h4>
+                            <p class="module-desc">Bias, fairness, transparency, and AI governance frameworks</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 3 hours</span>
+                                <span class="module-exercises">🎯 4 exercises</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Applied Track -->
+                <div class="track" data-track="applied">
+                    <div class="track-header">
+                        <span class="track-icon">🚀</span>
+                        <h3 class="track-title">Applied Track</h3>
+                        <span class="track-modules">2 Modules</span>
+                    </div>
+                    <div class="modules-grid">
+                        <div class="module-card locked" data-module="11">
+                            <div class="module-status">🔒</div>
+                            <div class="module-number">11</div>
+                            <h4 class="module-title">Capstone Projects</h4>
+                            <p class="module-desc">End-to-end data science projects with real-world datasets</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 20 hours</span>
+                                <span class="module-exercises">🎯 3 projects</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="module-card locked" data-module="12">
+                            <div class="module-status">🔒</div>
+                            <div class="module-number">12</div>
+                            <h4 class="module-title">Industry Applications</h4>
+                            <p class="module-desc">Domain-specific case studies: Healthcare, Finance, Marketing</p>
+                            <div class="module-meta">
+                                <span class="module-duration">⏱ 8 hours</span>
+                                <span class="module-exercises">🎯 6 case studies</span>
+                            </div>
+                            <div class="module-progress">
+                                <div class="module-progress-bar" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Lab Section -->
+        <section id="interactive" class="section">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Interactive Lab</h2>
+                    <p class="section-subtitle">Hands-on exercises to practice and apply your skills</p>
+                </div>
+            </div>
+
+            <div class="lab-container">
+                <div class="lab-sidebar">
+                    <div class="lab-nav">
+                        <h4>Exercises</h4>
+                        <ul class="lab-exercise-list">
+                            <li class="lab-exercise-item active" data-exercise="stats">
+                                <span class="exercise-icon">📊</span>
+                                <span>Statistical Analysis</span>
+                            </li>
+                            <li class="lab-exercise-item" data-exercise="viz">
+                                <span class="exercise-icon">📈</span>
+                                <span>Data Visualization</span>
+                            </li>
+                            <li class="lab-exercise-item" data-exercise="ml">
+                                <span class="exercise-icon">🤖</span>
+                                <span>ML Playground</span>
+                            </li>
+                            <li class="lab-exercise-item" data-exercise="sql">
+                                <span class="exercise-icon">🗃️</span>
+                                <span>SQL Practice</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="lab-main">
+                    <!-- Statistics Exercise -->
+                    <div class="lab-exercise active" id="exercise-stats">
+                        <div class="exercise-header">
+                            <h3>Statistical Analysis Exercise</h3>
+                            <span class="badge badge-info">Foundation</span>
+                        </div>
+                        <div class="exercise-content">
+                            <div class="exercise-instructions">
+                                <p><strong>Task:</strong> Analyze the sample dataset and calculate key statistics.</p>
+                                <p>Use the controls below to explore descriptive statistics and understand data distribution.</p>
+                            </div>
+
+                            <div class="data-explorer">
+                                <div class="data-controls">
+                                    <div class="control-group">
+                                        <label>Sample Size</label>
+                                        <input type="range" id="sampleSize" min="10" max="200" value="50">
+                                        <span id="sampleSizeValue">50</span>
+                                    </div>
+                                    <div class="control-group">
+                                        <label>Distribution</label>
+                                        <select id="distribution">
+                                            <option value="normal">Normal</option>
+                                            <option value="uniform">Uniform</option>
+                                            <option value="skewed">Skewed</option>
+                                        </select>
+                                    </div>
+                                    <button class="btn btn-primary" id="generateData">Generate Data</button>
+                                </div>
+
+                                <div class="data-output">
+                                    <div class="chart-container">
+                                        <canvas id="histogramChart"></canvas>
+                                    </div>
+                                    <div class="stats-output">
+                                        <div class="stat-item">
+                                            <span class="stat-label">Mean</span>
+                                            <span class="stat-value" id="statMean">--</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <span class="stat-label">Median</span>
+                                            <span class="stat-value" id="statMedian">--</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <span class="stat-label">Std Dev</span>
+                                            <span class="stat-value" id="statStd">--</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <span class="stat-label">Min</span>
+                                            <span class="stat-value" id="statMin">--</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <span class="stat-label">Max</span>
+                                            <span class="stat-value" id="statMax">--</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <span class="stat-label">Range</span>
+                                            <span class="stat-value" id="statRange">--</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="exercise-questions">
+                                <h4>Knowledge Check</h4>
+                                <div class="question-card">
+                                    <p class="question-text">Based on your generated data, which measure of central tendency would best represent this dataset?</p>
+                                    <div class="question-options">
+                                        <label class="option">
+                                            <input type="radio" name="q1" value="mean">
+                                            <span>Mean</span>
+                                        </label>
+                                        <label class="option">
+                                            <input type="radio" name="q1" value="median">
+                                            <span>Median</span>
+                                        </label>
+                                        <label class="option">
+                                            <input type="radio" name="q1" value="mode">
+                                            <span>Mode</span>
+                                        </label>
+                                    </div>
+                                    <button class="btn btn-secondary btn-sm" onclick="checkAnswer()">Check Answer</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Visualization Exercise -->
+                    <div class="lab-exercise" id="exercise-viz">
+                        <div class="exercise-header">
+                            <h3>Data Visualization Exercise</h3>
+                            <span class="badge badge-info">Foundation</span>
+                        </div>
+                        <div class="exercise-content">
+                            <div class="exercise-instructions">
+                                <p><strong>Task:</strong> Create effective visualizations to communicate insights from data.</p>
+                            </div>
+                            <div class="viz-builder">
+                                <div class="viz-controls">
+                                    <div class="control-group">
+                                        <label>Chart Type</label>
+                                        <select id="chartType">
+                                            <option value="bar">Bar Chart</option>
+                                            <option value="line">Line Chart</option>
+                                            <option value="pie">Pie Chart</option>
+                                            <option value="scatter">Scatter Plot</option>
+                                        </select>
+                                    </div>
+                                    <div class="control-group">
+                                        <label>Dataset</label>
+                                        <select id="vizDataset">
+                                            <option value="sales">Sales Data</option>
+                                            <option value="temperature">Temperature</option>
+                                            <option value="demographics">Demographics</option>
+                                        </select>
+                                    </div>
+                                    <button class="btn btn-primary" id="updateViz">Update Chart</button>
+                                </div>
+                                <div class="viz-output">
+                                    <canvas id="vizChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ML Playground -->
+                    <div class="lab-exercise" id="exercise-ml">
+                        <div class="exercise-header">
+                            <h3>Machine Learning Playground</h3>
+                            <span class="badge badge-warning">Advanced</span>
+                        </div>
+                        <div class="exercise-content">
+                            <div class="exercise-instructions">
+                                <p><strong>Task:</strong> Train a simple classification model and observe how parameters affect performance.</p>
+                            </div>
+                            <div class="ml-playground">
+                                <div class="ml-controls">
+                                    <div class="control-group">
+                                        <label>Algorithm</label>
+                                        <select id="mlAlgorithm">
+                                            <option value="knn">K-Nearest Neighbors</option>
+                                            <option value="decision-tree">Decision Tree</option>
+                                            <option value="logistic">Logistic Regression</option>
+                                        </select>
+                                    </div>
+                                    <div class="control-group" id="knnParams">
+                                        <label>K Value (Neighbors)</label>
+                                        <input type="range" id="kValue" min="1" max="15" value="3">
+                                        <span id="kValueDisplay">3</span>
+                                    </div>
+                                    <button class="btn btn-primary" id="trainModel">Train Model</button>
+                                </div>
+                                <div class="ml-output">
+                                    <div class="chart-container">
+                                        <canvas id="mlChart"></canvas>
+                                    </div>
+                                    <div class="ml-metrics">
+                                        <div class="metric-card">
+                                            <span class="metric-label">Accuracy</span>
+                                            <span class="metric-value" id="mlAccuracy">--</span>
+                                        </div>
+                                        <div class="metric-card">
+                                            <span class="metric-label">Precision</span>
+                                            <span class="metric-value" id="mlPrecision">--</span>
+                                        </div>
+                                        <div class="metric-card">
+                                            <span class="metric-label">Recall</span>
+                                            <span class="metric-value" id="mlRecall">--</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SQL Practice -->
+                    <div class="lab-exercise" id="exercise-sql">
+                        <div class="exercise-header">
+                            <h3>SQL Practice</h3>
+                            <span class="badge badge-info">Analytics</span>
+                        </div>
+                        <div class="exercise-content">
+                            <div class="exercise-instructions">
+                                <p><strong>Task:</strong> Write SQL queries to extract insights from the database.</p>
+                            </div>
+                            <div class="sql-editor">
+                                <div class="sql-schema">
+                                    <h4>Database Schema</h4>
+                                    <div class="schema-table">
+                                        <p class="table-name">employees</p>
+                                        <ul>
+                                            <li>id (INT)</li>
+                                            <li>name (VARCHAR)</li>
+                                            <li>department (VARCHAR)</li>
+                                            <li>salary (DECIMAL)</li>
+                                            <li>hire_date (DATE)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="sql-input">
+                                    <textarea id="sqlQuery" placeholder="SELECT * FROM employees WHERE salary > 50000;">SELECT * FROM employees WHERE salary > 50000;</textarea>
+                                    <button class="btn btn-primary" id="runQuery">Run Query</button>
+                                </div>
+                                <div class="sql-output">
+                                    <h4>Results</h4>
+                                    <div class="results-table" id="sqlResults">
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th>id</th>
+                                                    <th>name</th>
+                                                    <th>department</th>
+                                                    <th>salary</th>
+                                                    <th>hire_date</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>1</td>
+                                                    <td>Alice Chen</td>
+                                                    <td>Engineering</td>
+                                                    <td>75,000</td>
+                                                    <td>2021-03-15</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>3</td>
+                                                    <td>Carol Davis</td>
+                                                    <td>Analytics</td>
+                                                    <td>68,000</td>
+                                                    <td>2020-08-22</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>5</td>
+                                                    <td>Eve Wilson</td>
+                                                    <td>Engineering</td>
+                                                    <td>82,000</td>
+                                                    <td>2019-11-01</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Assessments Section -->
+        <section id="assessments" class="section">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Assessments</h2>
+                    <p class="section-subtitle">Test your knowledge and track your learning progress</p>
+                </div>
+            </div>
+
+            <div class="assessments-grid">
+                <div class="assessment-card completed">
+                    <div class="assessment-header">
+                        <span class="assessment-icon">📊</span>
+                        <div class="assessment-badge">✓ Completed</div>
+                    </div>
+                    <h3 class="assessment-title">Data Fundamentals Quiz</h3>
+                    <p class="assessment-desc">Test your understanding of data types, structures, and quality concepts.</p>
+                    <div class="assessment-meta">
+                        <span>20 questions</span>
+                        <span>•</span>
+                        <span>30 minutes</span>
+                    </div>
+                    <div class="assessment-score">
+                        <span class="score-label">Your Score</span>
+                        <span class="score-value">92%</span>
+                    </div>
+                    <button class="btn btn-secondary">Review Answers</button>
+                </div>
+
+                <div class="assessment-card completed">
+                    <div class="assessment-header">
+                        <span class="assessment-icon">📈</span>
+                        <div class="assessment-badge">✓ Completed</div>
+                    </div>
+                    <h3 class="assessment-title">Statistics Assessment</h3>
+                    <p class="assessment-desc">Evaluate your statistical thinking and hypothesis testing skills.</p>
+                    <div class="assessment-meta">
+                        <span>25 questions</span>
+                        <span>•</span>
+                        <span>45 minutes</span>
+                    </div>
+                    <div class="assessment-score">
+                        <span class="score-label">Your Score</span>
+                        <span class="score-value">85%</span>
+                    </div>
+                    <button class="btn btn-secondary">Review Answers</button>
+                </div>
+
+                <div class="assessment-card available">
+                    <div class="assessment-header">
+                        <span class="assessment-icon">🎨</span>
+                        <div class="assessment-badge badge-warning">Available</div>
+                    </div>
+                    <h3 class="assessment-title">Data Visualization Exam</h3>
+                    <p class="assessment-desc">Demonstrate your ability to create effective visualizations.</p>
+                    <div class="assessment-meta">
+                        <span>15 questions</span>
+                        <span>•</span>
+                        <span>40 minutes</span>
+                    </div>
+                    <button class="btn btn-primary">Start Assessment</button>
+                </div>
+
+                <div class="assessment-card available">
+                    <div class="assessment-header">
+                        <span class="assessment-icon">🔧</span>
+                        <div class="assessment-badge badge-warning">Available</div>
+                    </div>
+                    <h3 class="assessment-title">Data Wrangling Challenge</h3>
+                    <p class="assessment-desc">Practical test of data cleaning and transformation skills.</p>
+                    <div class="assessment-meta">
+                        <span>10 tasks</span>
+                        <span>•</span>
+                        <span>60 minutes</span>
+                    </div>
+                    <button class="btn btn-primary">Start Assessment</button>
+                </div>
+
+                <div class="assessment-card locked">
+                    <div class="assessment-header">
+                        <span class="assessment-icon">🤖</span>
+                        <div class="assessment-badge badge-neutral">🔒 Locked</div>
+                    </div>
+                    <h3 class="assessment-title">Machine Learning Certification</h3>
+                    <p class="assessment-desc">Comprehensive assessment covering ML concepts and applications.</p>
+                    <div class="assessment-meta">
+                        <span>40 questions</span>
+                        <span>•</span>
+                        <span>90 minutes</span>
+                    </div>
+                    <p class="assessment-requirement">Complete AI & ML Track to unlock</p>
+                </div>
+
+                <div class="assessment-card locked">
+                    <div class="assessment-header">
+                        <span class="assessment-icon">🏆</span>
+                        <div class="assessment-badge badge-neutral">🔒 Locked</div>
+                    </div>
+                    <h3 class="assessment-title">DLP Final Certification</h3>
+                    <p class="assessment-desc">Final comprehensive exam covering all programme modules.</p>
+                    <div class="assessment-meta">
+                        <span>60 questions</span>
+                        <span>•</span>
+                        <span>120 minutes</span>
+                    </div>
+                    <p class="assessment-requirement">Complete all modules to unlock</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Capstone Projects</h2>
+                    <p class="section-subtitle">Apply your skills to real-world data challenges</p>
+                </div>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="project-category">Healthcare</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Patient Outcome Prediction</h3>
+                        <p class="project-desc">Build a predictive model to identify patients at risk of readmission using historical health data.</p>
+                        <div class="project-skills">
+                            <span class="skill-tag">Classification</span>
+                            <span class="skill-tag">Feature Engineering</span>
+                            <span class="skill-tag">Python</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-difficulty">⚡ Advanced</span>
+                            <span class="project-time">⏱ 15-20 hours</span>
+                        </div>
+                        <button class="btn btn-primary">View Project</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="project-category">Finance</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Credit Risk Assessment</h3>
+                        <p class="project-desc">Develop a credit scoring model to evaluate loan applications and predict default probability.</p>
+                        <div class="project-skills">
+                            <span class="skill-tag">Logistic Regression</span>
+                            <span class="skill-tag">Model Evaluation</span>
+                            <span class="skill-tag">SQL</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-difficulty">⚡ Intermediate</span>
+                            <span class="project-time">⏱ 10-15 hours</span>
+                        </div>
+                        <button class="btn btn-primary">View Project</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="project-category">Marketing</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Customer Segmentation</h3>
+                        <p class="project-desc">Use clustering techniques to segment customers and develop targeted marketing strategies.</p>
+                        <div class="project-skills">
+                            <span class="skill-tag">K-Means</span>
+                            <span class="skill-tag">Visualization</span>
+                            <span class="skill-tag">Business Insights</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-difficulty">⚡ Intermediate</span>
+                            <span class="project-time">⏱ 8-12 hours</span>
+                        </div>
+                        <button class="btn btn-primary">View Project</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <span class="project-category">Operations</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Demand Forecasting</h3>
+                        <p class="project-desc">Create a time series forecasting model to predict product demand and optimize inventory.</p>
+                        <div class="project-skills">
+                            <span class="skill-tag">Time Series</span>
+                            <span class="skill-tag">ARIMA</span>
+                            <span class="skill-tag">Forecasting</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-difficulty">⚡ Advanced</span>
+                            <span class="project-time">⏱ 12-18 hours</span>
+                        </div>
+                        <button class="btn btn-primary">View Project</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span class="project-category">HR Analytics</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Employee Attrition Analysis</h3>
+                        <p class="project-desc">Analyze workforce data to identify factors driving employee turnover and recommend interventions.</p>
+                        <div class="project-skills">
+                            <span class="skill-tag">EDA</span>
+                            <span class="skill-tag">Dashboard</span>
+                            <span class="skill-tag">Recommendations</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-difficulty">⚡ Beginner</span>
+                            <span class="project-time">⏱ 6-10 hours</span>
+                        </div>
+                        <button class="btn btn-primary">View Project</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <span class="project-category">Text Analytics</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sentiment Analysis Dashboard</h3>
+                        <p class="project-desc">Build an NLP pipeline to analyze customer feedback and visualize sentiment trends.</p>
+                        <div class="project-skills">
+                            <span class="skill-tag">NLP</span>
+                            <span class="skill-tag">Sentiment</span>
+                            <span class="skill-tag">Dashboard</span>
+                        </div>
+                        <div class="project-meta">
+                            <span class="project-difficulty">⚡ Advanced</span>
+                            <span class="project-time">⏱ 15-20 hours</span>
+                        </div>
+                        <button class="btn btn-primary">View Project</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="section">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Resources</h2>
+                    <p class="section-subtitle">Supplementary materials to support your learning journey</p>
+                </div>
+            </div>
+
+            <div class="resources-grid">
+                <div class="resource-category">
+                    <h3 class="resource-category-title">
+                        <span class="resource-icon">📚</span>
+                        Reading Materials
+                    </h3>
+                    <div class="resource-list">
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">PDF</span>
+                            <span class="resource-name">Introduction to Data Science</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">PDF</span>
+                            <span class="resource-name">Statistics Fundamentals Handbook</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">PDF</span>
+                            <span class="resource-name">Machine Learning Algorithms Guide</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">PDF</span>
+                            <span class="resource-name">AI Ethics Framework</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="resource-category">
+                    <h3 class="resource-category-title">
+                        <span class="resource-icon">🎥</span>
+                        Video Library
+                    </h3>
+                    <div class="resource-list">
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Video</span>
+                            <span class="resource-name">Data Cleaning Best Practices</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Video</span>
+                            <span class="resource-name">Building Your First ML Model</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Video</span>
+                            <span class="resource-name">Effective Data Visualization</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Video</span>
+                            <span class="resource-name">SQL for Data Analysis</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="resource-category">
+                    <h3 class="resource-category-title">
+                        <span class="resource-icon">🔧</span>
+                        Tools & Software
+                    </h3>
+                    <div class="resource-list">
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Tool</span>
+                            <span class="resource-name">Python Setup Guide</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Tool</span>
+                            <span class="resource-name">Jupyter Notebook Tutorial</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Tool</span>
+                            <span class="resource-name">SQL Workbench Installation</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Tool</span>
+                            <span class="resource-name">Tableau Getting Started</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="resource-category">
+                    <h3 class="resource-category-title">
+                        <span class="resource-icon">📁</span>
+                        Datasets
+                    </h3>
+                    <div class="resource-list">
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">CSV</span>
+                            <span class="resource-name">Sample Sales Dataset</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">CSV</span>
+                            <span class="resource-name">Customer Demographics</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">CSV</span>
+                            <span class="resource-name">Employee HR Data</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">JSON</span>
+                            <span class="resource-name">API Response Samples</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="resource-category">
+                    <h3 class="resource-category-title">
+                        <span class="resource-icon">📝</span>
+                        Cheat Sheets
+                    </h3>
+                    <div class="resource-list">
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">PDF</span>
+                            <span class="resource-name">Python Pandas Cheat Sheet</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">PDF</span>
+                            <span class="resource-name">SQL Quick Reference</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">PDF</span>
+                            <span class="resource-name">Statistics Formulas</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">PDF</span>
+                            <span class="resource-name">ML Algorithm Selector</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="resource-category">
+                    <h3 class="resource-category-title">
+                        <span class="resource-icon">🔗</span>
+                        External Links
+                    </h3>
+                    <div class="resource-list">
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Link</span>
+                            <span class="resource-name">Kaggle Datasets</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Link</span>
+                            <span class="resource-name">Google Colab</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Link</span>
+                            <span class="resource-name">Scikit-learn Documentation</span>
+                        </a>
+                        <a href="#" class="resource-item">
+                            <span class="resource-type">Link</span>
+                            <span class="resource-name">Towards Data Science</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Consultation Section -->
+            <div class="consultation-section">
+                <div class="consultation-content">
+                    <h3>Need One-on-One Support?</h3>
+                    <p>Schedule a consultation with our instructors to get personalized guidance on complex concepts or project work.</p>
+                    <button class="btn btn-primary">Book Consultation</button>
+                </div>
+                <div class="consultation-image">
+                    <div class="consultation-icon">💬</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">◈</span>
+                <span>Data Literacy Programme</span>
+            </div>
+            <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+            <div class="footer-copyright">
+                © 2024 DLP. Empowering data-driven excellence.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
+

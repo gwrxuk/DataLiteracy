@@ -1,0 +1,35 @@
+# Git
+.git
+.gitignore
+
+# Documentation (not needed in container)
+*.md
+!index.html
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Misc
+*.log
+*.tmp
+

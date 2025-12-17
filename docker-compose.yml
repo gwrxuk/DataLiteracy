@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  # Web application - Static frontend
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dlp-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # Optional: Python environment for data science work
+  jupyter:
+    image: jupyter/scipy-notebook:latest
+    container_name: dlp-jupyter
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./projects:/home/jovyan/projects
+      - ./resources:/home/jovyan/resources
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+      - JUPYTER_TOKEN=dlp2024
+    restart: unless-stopped
+    profiles:
+      - jupyter
+
+networks:
+  default:
+    name: dlp-network
+

@@ -1,0 +1,138 @@
+{
+  "quiz": {
+    "id": "data-fundamentals-quiz",
+    "title": "Data Fundamentals Quiz",
+    "module": 1,
+    "duration_minutes": 30,
+    "passing_score": 70,
+    "questions": [
+      {
+        "id": 1,
+        "type": "multiple_choice",
+        "question": "Which of the following best describes 'data'?",
+        "options": [
+          "Conclusions drawn from analysis",
+          "Raw facts and figures collected for reference or analysis",
+          "Visualizations and charts",
+          "Business strategies"
+        ],
+        "correct_answer": 1,
+        "explanation": "Data refers to raw facts, statistics, or items of information that have been collected and can be processed to extract meaningful information."
+      },
+      {
+        "id": 2,
+        "type": "multiple_choice",
+        "question": "What type of data would 'Customer Satisfaction Rating (1-5)' be classified as?",
+        "options": [
+          "Nominal",
+          "Ordinal",
+          "Continuous",
+          "Discrete"
+        ],
+        "correct_answer": 1,
+        "explanation": "This is ordinal data because the ratings have a natural order (1 < 2 < 3 < 4 < 5), but the intervals between them may not be equal."
+      },
+      {
+        "id": 3,
+        "type": "multiple_choice",
+        "question": "Which data quality dimension asks: 'Does the data correctly represent reality?'",
+        "options": [
+          "Completeness",
+          "Timeliness",
+          "Accuracy",
+          "Consistency"
+        ],
+        "correct_answer": 2,
+        "explanation": "Accuracy refers to how well the data reflects the real-world conditions or values it represents."
+      },
+      {
+        "id": 4,
+        "type": "true_false",
+        "question": "ZIP codes should be treated as numerical data because they contain numbers.",
+        "correct_answer": false,
+        "explanation": "ZIP codes are categorical (nominal) data. Although they contain numbers, mathematical operations like averaging don't make sense for them."
+      },
+      {
+        "id": 5,
+        "type": "multiple_choice",
+        "question": "What is structured data?",
+        "options": [
+          "Data stored in emails and documents",
+          "Data organized in rows and columns with a defined schema",
+          "Data from social media posts",
+          "Data that has been cleaned"
+        ],
+        "correct_answer": 1,
+        "explanation": "Structured data is organized in a predefined format, typically in tables with rows and columns, such as relational databases and spreadsheets."
+      },
+      {
+        "id": 6,
+        "type": "multiple_select",
+        "question": "Which of the following are examples of unstructured data? (Select all that apply)",
+        "options": [
+          "Customer reviews",
+          "Excel spreadsheets",
+          "Video recordings",
+          "SQL database tables",
+          "Email messages"
+        ],
+        "correct_answers": [0, 2, 4],
+        "explanation": "Customer reviews, video recordings, and email messages are unstructured because they don't follow a predefined format. Spreadsheets and database tables are structured."
+      },
+      {
+        "id": 7,
+        "type": "multiple_choice",
+        "question": "In the data lifecycle, which phase comes after data collection?",
+        "options": [
+          "Data analysis",
+          "Data storage",
+          "Data visualization",
+          "Data archival"
+        ],
+        "correct_answer": 1,
+        "explanation": "After data is collected, it typically needs to be stored before it can be processed and analyzed."
+      },
+      {
+        "id": 8,
+        "type": "fill_blank",
+        "question": "The principle 'Garbage in, garbage out' emphasizes the importance of data _______.",
+        "correct_answers": ["quality", "Quality", "QUALITY"],
+        "explanation": "This principle highlights that the quality of output is determined by the quality of input data."
+      },
+      {
+        "id": 9,
+        "type": "multiple_choice",
+        "question": "Which of the following is NOT a common data quality issue?",
+        "options": [
+          "Missing values",
+          "Duplicate records",
+          "Data normalization",
+          "Inconsistent formats"
+        ],
+        "correct_answer": 2,
+        "explanation": "Data normalization is a data preparation technique, not a data quality issue. Missing values, duplicates, and inconsistent formats are common quality problems."
+      },
+      {
+        "id": 10,
+        "type": "multiple_choice",
+        "question": "What differentiates 'information' from 'data'?",
+        "options": [
+          "Information is always numerical",
+          "Information has context and meaning",
+          "Information is stored in databases",
+          "Information cannot be visualized"
+        ],
+        "correct_answer": 1,
+        "explanation": "Data becomes information when it is given context and meaning, allowing it to be useful for decision-making."
+      }
+    ]
+  },
+  "settings": {
+    "randomize_questions": true,
+    "randomize_options": true,
+    "show_feedback": true,
+    "allow_review": true,
+    "max_attempts": 3
+  }
+}
+
